@@ -24,44 +24,48 @@
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Python                   6 hrs 55 mins       ███████████████░░░░░░░░░░   61.50 % 
-Markdown                 2 hrs 30 mins       ██████░░░░░░░░░░░░░░░░░░░   22.21 % 
-TypeScript               29 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.36 % 
-JavaScript               26 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.88 % 
-Other                    23 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.42 % 
+Python                   4 hrs 36 mins       ███████████░░░░░░░░░░░░░░   42.11 % 
+Markdown                 2 hrs 40 mins       ██████░░░░░░░░░░░░░░░░░░░   24.43 % 
+JavaScript               1 hr 26 mins        ███░░░░░░░░░░░░░░░░░░░░░░   13.20 % 
+JSON                     41 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.38 % 
+Other                    31 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.85 % 
 
 🔥 Editors: 
-Codex Vscode             9 hrs 53 mins       ██████████████████████░░░   87.94 % 
-VS Code                  1 hr 21 mins        ███░░░░░░░░░░░░░░░░░░░░░░   12.06 % 
+Codex Vscode             8 hrs 34 mins       ████████████████████░░░░░   78.27 % 
+VS Code                  1 hr 51 mins        ████░░░░░░░░░░░░░░░░░░░░░   16.92 % 
+Antigravity Desktop      26 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.00 % 
+Antigravity              5 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.81 % 
 
 🐱‍💻 Projects: 
-ZSM-1                    10 hrs 31 mins      ███████████████████████░░   93.56 % 
-codex                    43 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.44 % 
+ZSM-1                    9 hrs 47 mins       ██████████████████████░░░   89.50 % 
+codex                    50 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.73 % 
+CG                       18 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.77 % 
 
 💻 Operating System: 
-Windows                  11 hrs 15 mins      █████████████████████████   100.00 % 
+Windows                  10 hrs 56 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 11 hrs 3 mins (98.31%)
+⏱ AI Coding Time: 10 hrs 16 mins (93.89%)
 
-✍️ 4,241 lines written by AI, 2 lines written by hand (99.95% AI-written)
+✍️ 3,426 lines written by AI, 41 lines written by hand (98.82% AI-written)
 
-🔤 6,789,423 Input Tokens, 543,386 Output Tokens
+🔤 6,489,405 Input Tokens, 422,511 Output Tokens
 
-💵 $34.39 Estimated AI Cost This Week
+💵 $29.77 Estimated AI Cost This Week
 
-🧠 8 AI Sessions, 52 AI Prompts
+🧠 14 AI Sessions, 76 AI Prompts
 
-GPT                      4,257 lines         █████████████████████████   100.00 % 
+GPT                      3,439 lines         █████████████████████████   100.00 % 
+Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 99.95% of written lines came from AI
-📝 Concise Prompter — average 347 characters per prompt
-🔁 Iterative Prompter — average 6 prompts per session
-🚀 High AI Trust — 0.07% of changed lines were hand-edited
+🤖 AI-Driven — 98.82% of written lines came from AI
+📝 Concise Prompter — average 318 characters per prompt
+🔁 Iterative Prompter — average 5 prompts per session
+🚀 High AI Trust — 1.29% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Python** 
