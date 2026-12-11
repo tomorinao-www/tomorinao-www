@@ -14,9 +14,9 @@
 
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-706%20hrs%2024%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-707%20hrs%2030%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-210%20hrs%2049%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-211%20hrs%2055%20mins-blue?style=flat)
 
 📊 **This Week I Spent My Time On** 
 
@@ -24,49 +24,50 @@
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Python                   4 hrs 5 mins        ████████░░░░░░░░░░░░░░░░░   33.08 % 
-Markdown                 3 hrs 37 mins       ███████░░░░░░░░░░░░░░░░░░   29.24 % 
-Other                    1 hr 42 mins        ███░░░░░░░░░░░░░░░░░░░░░░   13.80 % 
-JavaScript               1 hr 26 mins        ███░░░░░░░░░░░░░░░░░░░░░░   11.66 % 
-JSON                     41 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.64 % 
+Python                   5 hrs 40 mins       ███████████░░░░░░░░░░░░░░   45.37 % 
+Markdown                 2 hrs 31 mins       █████░░░░░░░░░░░░░░░░░░░░   20.18 % 
+Other                    1 hr 43 mins        ███░░░░░░░░░░░░░░░░░░░░░░   13.85 % 
+JavaScript               1 hr                ██░░░░░░░░░░░░░░░░░░░░░░░   08.07 % 
+JSON                     42 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.65 % 
 
 🔥 Editors: 
-Codex Vscode             7 hrs 1 min         ██████████████░░░░░░░░░░░   56.63 % 
-Antigravity Desktop      2 hrs 24 mins       █████░░░░░░░░░░░░░░░░░░░░   19.42 % 
-VS Code                  2 hrs 18 mins       █████░░░░░░░░░░░░░░░░░░░░   18.57 % 
-Antigravity CLI          34 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.67 % 
+Codex Vscode             5 hrs 29 mins       ███████████░░░░░░░░░░░░░░   43.90 % 
+Antigravity Desktop      4 hrs 11 mins       ████████░░░░░░░░░░░░░░░░░   33.51 % 
+VS Code                  2 hrs 9 mins        ████░░░░░░░░░░░░░░░░░░░░░   17.25 % 
+Antigravity CLI          34 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.63 % 
 Antigravity              5 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.71 % 
 
 🐱‍💻 Projects: 
-ZSM-1                    11 hrs 10 mins      ███████████████████████░░   90.13 % 
-codex                    50 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.83 % 
-CG                       22 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.04 % 
+ZSM-1                    10 hrs 42 mins      █████████████████████░░░░   85.75 % 
+CG                       1 hr 21 mins        ███░░░░░░░░░░░░░░░░░░░░░░   10.81 % 
+codex                    24 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.28 % 
+Unknown Project          1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.16 % 
 
 💻 Operating System: 
-Windows                  12 hrs 23 mins      █████████████████████████   100.00 % 
+Windows                  12 hrs 29 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 11 hrs 43 mins (94.65%)
+⏱ AI Coding Time: 12 hrs (96.16%)
 
-✍️ 1,698 lines written by AI, 41 lines written by hand (97.64% AI-written)
+✍️ 1,685 lines written by AI, 47 lines written by hand (97.29% AI-written)
 
-🔤 5,239,157 Input Tokens, 342,399 Output Tokens
+🔤 4,082,121 Input Tokens, 254,279 Output Tokens
 
-💵 $25.12 Estimated AI Cost This Week
+💵 $19.60 Estimated AI Cost This Week
 
-🧠 17 AI Sessions, 119 AI Prompts
+🧠 21 AI Sessions, 140 AI Prompts
 
-GPT                      1,703 lines         █████████████████████████   100.00 % 
+GPT                      1,693 lines         █████████████████████████   100.00 % 
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 97.64% of written lines came from AI
-📝 Concise Prompter — average 262 characters per prompt
+🤖 AI-Driven — 97.29% of written lines came from AI
+📝 Concise Prompter — average 198 characters per prompt
 🔁 Iterative Prompter — average 7 prompts per session
-🚀 High AI Trust — 2.57% of changed lines were hand-edited
+🚀 High AI Trust — 2.87% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Python** 
