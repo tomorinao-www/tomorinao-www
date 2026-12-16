@@ -14,9 +14,9 @@
 
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-710%20hrs%2055%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-712%20hrs%2059%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-215%20hrs%2019%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-218%20hrs%201%20min-blue?style=flat)
 
 📊 **This Week I Spent My Time On** 
 
@@ -24,49 +24,49 @@
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Python                   3 hrs 26 mins       ███████████░░░░░░░░░░░░░░   43.97 % 
-Other                    2 hrs 2 mins        ███████░░░░░░░░░░░░░░░░░░   26.06 % 
-Markdown                 1 hr 47 mins        ██████░░░░░░░░░░░░░░░░░░░   22.84 % 
-TypeScript               22 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.69 % 
-Text                     5 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.22 % 
+Python                   4 hrs               █████████████░░░░░░░░░░░░   52.89 % 
+Markdown                 1 hr 54 mins        ██████░░░░░░░░░░░░░░░░░░░   25.15 % 
+Other                    1 hr                ███░░░░░░░░░░░░░░░░░░░░░░   13.20 % 
+TypeScript               25 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.65 % 
+Text                     5 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.26 % 
 
 🔥 Editors: 
-Antigravity Desktop      3 hrs 56 mins       █████████████░░░░░░░░░░░░   50.32 % 
-Codex Vscode             2 hrs 6 mins        ███████░░░░░░░░░░░░░░░░░░   26.91 % 
-VS Code                  1 hr 12 mins        ████░░░░░░░░░░░░░░░░░░░░░   15.37 % 
-Antigravity CLI          34 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.39 % 
+Codex Vscode             3 hrs 16 mins       ███████████░░░░░░░░░░░░░░   43.09 % 
+Antigravity Desktop      2 hrs 8 mins        ███████░░░░░░░░░░░░░░░░░░   28.34 % 
+VS Code                  1 hr 35 mins        █████░░░░░░░░░░░░░░░░░░░░   20.93 % 
+Antigravity CLI          34 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.63 % 
 
 🐱‍💻 Projects: 
-ZSM-1                    6 hrs 13 mins       ████████████████████░░░░░   79.53 % 
-CG                       1 hr 2 mins         ███░░░░░░░░░░░░░░░░░░░░░░   13.38 % 
-english                  32 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.83 % 
-Unknown Project          1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.25 % 
+ZSM-1                    5 hrs 24 mins       ██████████████████░░░░░░░   71.43 % 
+english                  1 hr 10 mins        ████░░░░░░░░░░░░░░░░░░░░░   15.46 % 
+CG                       58 mins             ███░░░░░░░░░░░░░░░░░░░░░░   12.84 % 
+Unknown Project          1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.26 % 
 
 💻 Operating System: 
-Windows                  7 hrs 49 mins       █████████████████████████   100.00 % 
+Windows                  7 hrs 34 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 7 hrs 48 mins (99.61%)
+⏱ AI Coding Time: 7 hrs 12 mins (95.02%)
 
-✍️ 911 lines written by AI, 8 lines written by hand (99.13% AI-written)
+✍️ 1,890 lines written by AI, 9 lines written by hand (99.53% AI-written)
 
-🔤 2,892,613 Input Tokens, 115,090 Output Tokens
+🔤 4,147,534 Input Tokens, 163,824 Output Tokens
 
-💵 $10.90 Estimated AI Cost This Week
+💵 $15.58 Estimated AI Cost This Week
 
-🧠 16 AI Sessions, 96 AI Prompts
+🧠 16 AI Sessions, 83 AI Prompts
 
-GPT                      1,044 lines         █████████████████████████   100.00 % 
+GPT                      2,023 lines         █████████████████████████   100.00 % 
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 99.13% of written lines came from AI
-📝 Concise Prompter — average 217 characters per prompt
-🔁 Iterative Prompter — average 6 prompts per session
-🚀 High AI Trust — 0.76% of changed lines were hand-edited
+🤖 AI-Driven — 99.53% of written lines came from AI
+📝 Concise Prompter — average 241 characters per prompt
+🔁 Iterative Prompter — average 5 prompts per session
+🚀 High AI Trust — 0.49% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Python** 
