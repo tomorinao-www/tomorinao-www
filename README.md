@@ -24,44 +24,40 @@
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Python                   1 hr 42 mins        █████████████░░░░░░░░░░░░   50.39 % 
-Markdown                 43 mins             █████░░░░░░░░░░░░░░░░░░░░   21.50 % 
-Other                    35 mins             ████░░░░░░░░░░░░░░░░░░░░░   17.59 % 
-TypeScript               18 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.24 % 
-CSS                      1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.66 % 
+Python                   1 hr 8 mins         ████████████████░░░░░░░░░   63.38 % 
+Other                    24 mins             ██████░░░░░░░░░░░░░░░░░░░   22.64 % 
+TypeScript               15 mins             ███░░░░░░░░░░░░░░░░░░░░░░   13.98 % 
 
 🔥 Editors: 
-Codex Vscode             2 hrs 57 mins       ██████████████████████░░░   87.33 % 
-VS Code                  25 mins             ███░░░░░░░░░░░░░░░░░░░░░░   12.67 % 
+Codex Vscode             1 hr 47 mins        █████████████████████████   100.00 % 
 
 🐱‍💻 Projects: 
-ZSM-1                    2 hrs 44 mins       ████████████████████░░░░░   81.19 % 
-english                  38 mins             █████░░░░░░░░░░░░░░░░░░░░   18.81 % 
+ZSM-1                    1 hr 47 mins        █████████████████████████   100.00 % 
 
 💻 Operating System: 
-Windows                  3 hrs 23 mins       █████████████████████████   100.00 % 
+Windows                  1 hr 47 mins        █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 3 hrs 2 mins (89.75%)
+⏱ AI Coding Time: 1 hr 47 mins (100.0%)
 
-✍️ 1,682 lines written by AI, 1 lines written by hand (99.94% AI-written)
+✍️ 703 lines written by AI, 0 lines written by hand (100.0% AI-written)
 
-🔤 11,749,923 Input Tokens, 156,837 Output Tokens
+🔤 10,495,002 Input Tokens, 108,103 Output Tokens
 
-💵 $32.14 Estimated AI Cost This Week
+💵 $27.46 Estimated AI Cost This Week
 
-🧠 7 AI Sessions, 27 AI Prompts
+🧠 5 AI Sessions, 16 AI Prompts
 
-GPT                      1,686 lines         █████████████████████████   100.00 % 
+GPT                      707 lines           █████████████████████████   100.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 99.94% of written lines came from AI
-📝 Concise Prompter — average 250 characters per prompt
-🔁 Iterative Prompter — average 4 prompts per session
-🚀 High AI Trust — 0.12% of changed lines were hand-edited
+🤖 AI-Driven — 100.0% of written lines came from AI
+📝 Concise Prompter — average 393 characters per prompt
+🔁 Iterative Prompter — average 3 prompts per session
+🚀 High AI Trust — 0.0% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Python** 
