@@ -24,39 +24,41 @@
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Python                   1 hr 8 mins         ████████████████░░░░░░░░░   63.38 % 
-Other                    24 mins             ██████░░░░░░░░░░░░░░░░░░░   22.64 % 
-TypeScript               15 mins             ███░░░░░░░░░░░░░░░░░░░░░░   13.98 % 
+Python                   14 mins             ███████████░░░░░░░░░░░░░░   44.20 % 
+TypeScript               12 mins             █████████░░░░░░░░░░░░░░░░   37.54 % 
+Other                    5 mins              ████░░░░░░░░░░░░░░░░░░░░░   15.60 % 
+HTML                     0 secs              █░░░░░░░░░░░░░░░░░░░░░░░░   02.65 % 
 
 🔥 Editors: 
-Codex Vscode             1 hr 47 mins        █████████████████████████   100.00 % 
+Codex Vscode             32 mins             ████████████████████████░   97.35 % 
+VS Code                  0 secs              █░░░░░░░░░░░░░░░░░░░░░░░░   02.65 % 
 
 🐱‍💻 Projects: 
-ZSM-1                    1 hr 47 mins        █████████████████████████   100.00 % 
+ZSM-1                    33 mins             █████████████████████████   100.00 % 
 
 💻 Operating System: 
-Windows                  1 hr 47 mins        █████████████████████████   100.00 % 
+Windows                  33 mins             █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 1 hr 47 mins (100.0%)
+⏱ AI Coding Time: 32 mins (97.35%)
 
-✍️ 703 lines written by AI, 0 lines written by hand (100.0% AI-written)
+✍️ 165 lines written by AI, 0 lines written by hand (100.0% AI-written)
 
-🔤 10,495,002 Input Tokens, 108,103 Output Tokens
+🔤 3,290,902 Input Tokens, 29,745 Output Tokens
 
-💵 $27.46 Estimated AI Cost This Week
+💵 $8.24 Estimated AI Cost This Week
 
-🧠 5 AI Sessions, 16 AI Prompts
+🧠 4 AI Sessions, 7 AI Prompts
 
-GPT                      707 lines           █████████████████████████   100.00 % 
+GPT                      166 lines           █████████████████████████   100.00 % 
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 100.0% of written lines came from AI
-📝 Concise Prompter — average 393 characters per prompt
-🔁 Iterative Prompter — average 3 prompts per session
+📄 Detailed Prompter — average 853 characters per prompt
+🔁 Iterative Prompter — average 2 prompts per session
 🚀 High AI Trust — 0.0% of changed lines were hand-edited
 ```
 
