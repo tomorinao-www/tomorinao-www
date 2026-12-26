@@ -14,7 +14,7 @@
 
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-714%20hrs%2022%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-714%20hrs%2023%20mins-blue?style=flat)
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-219%20hrs%2049%20mins-blue?style=flat)
 
@@ -24,42 +24,22 @@
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Python                   14 mins             ███████████░░░░░░░░░░░░░░   44.20 % 
-TypeScript               12 mins             █████████░░░░░░░░░░░░░░░░   37.54 % 
-Other                    5 mins              ████░░░░░░░░░░░░░░░░░░░░░   15.60 % 
-HTML                     0 secs              █░░░░░░░░░░░░░░░░░░░░░░░░   02.65 % 
+HTML                     0 secs              █████████████████████████   100.00 % 
 
 🔥 Editors: 
-Codex Vscode             32 mins             ████████████████████████░   97.35 % 
-VS Code                  0 secs              █░░░░░░░░░░░░░░░░░░░░░░░░   02.65 % 
+VS Code                  0 secs              █████████████████████████   100.00 % 
 
 🐱‍💻 Projects: 
-ZSM-1                    33 mins             █████████████████████████   100.00 % 
+ZSM-1                    0 secs              █████████████████████████   100.00 % 
 
 💻 Operating System: 
-Windows                  33 mins             █████████████████████████   100.00 % 
+Windows                  0 secs              █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 32 mins (97.35%)
-
-✍️ 165 lines written by AI, 0 lines written by hand (100.0% AI-written)
-
-🔤 3,290,902 Input Tokens, 29,745 Output Tokens
-
-💵 $8.24 Estimated AI Cost This Week
-
-🧠 4 AI Sessions, 7 AI Prompts
-
-GPT                      166 lines           █████████████████████████   100.00 % 
-
-🔎 AI Coding Insights:
-🤖 AI-Driven — 100.0% of written lines came from AI
-📄 Detailed Prompter — average 853 characters per prompt
-🔁 Iterative Prompter — average 2 prompts per session
-🚀 High AI Trust — 0.0% of changed lines were hand-edited
+No AI Coding Activity Tracked This Week
 ```
 
 **I Mostly Code in Python** 
