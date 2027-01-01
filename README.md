@@ -16,7 +16,7 @@
 <!--START_SECTION:waka-->
 ![Code Time](http://img.shields.io/badge/Code%20Time-714%20hrs%2023%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-222%20hrs%2035%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-223%20hrs%2046%20mins-blue?style=flat)
 
 📊 **This Week I Spent My Time On** 
 
@@ -24,24 +24,22 @@
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Other                    3 hrs 35 mins       █████████████████████████   99.59 % 
-HTML                     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.41 % 
+Other                    3 hrs 35 mins       █████████████████████████   100.00 % 
 
 🔥 Editors: 
-Codex Vscode             3 hrs 35 mins       █████████████████████████   99.59 % 
-VS Code                  0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.41 % 
+Codex Vscode             3 hrs 35 mins       █████████████████████████   100.00 % 
 
 🐱‍💻 Projects: 
-ZSM-1                    3 hrs 36 mins       █████████████████████████   100.00 % 
+ZSM-1                    3 hrs 35 mins       █████████████████████████   100.00 % 
 
 💻 Operating System: 
-Windows                  3 hrs 36 mins       █████████████████████████   100.00 % 
+Windows                  3 hrs 35 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 3 hrs 35 mins (99.59%)
+⏱ AI Coding Time: 3 hrs 35 mins (100.0%)
 
 ✍️ 0 lines written by AI, 0 lines written by hand (0% AI-written)
 
